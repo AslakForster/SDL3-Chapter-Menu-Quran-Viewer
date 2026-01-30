@@ -18,11 +18,11 @@ win64 version needs SDL3.dll and SDL3_ttf.dll beside it.
 
 Linux_86_64
 Run by:
-./SDL3_ch.-menu_Quran_viewer_en.pickthall_(English)_PNSL_1.0.0_Linux_86_64
+./SDL3_ch.-menu_Quran_viewer_en.pickthall_English_PNSL_1.0.0_Linux_86_64
 
 or
 
-./SDL3_ch.-menu_Quran_viewer_quran-uthmani-min_(Arabic)_PNSL_1.0.0_Linux_86_64
+./SDL3_ch.-menu_Quran_viewer_quran-uthmani-min_Arabic_PNSL_1.0.0_Linux_86_64
 
 Author
 Christopher Forster 2026
